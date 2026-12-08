@@ -1,5 +1,5 @@
 
-cd ~/MONITOR
+cd ~/setup.py
 
 cat > app.py <<'PY'
 from flask import Flask, render_template_string
